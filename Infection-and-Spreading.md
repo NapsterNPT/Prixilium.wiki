@@ -1,7 +1,3 @@
-# Infection & Spreading
-
----
-
 ## How It Spreads
 
 - **Spread Range:** Scans up to **128** nearby positions within a **±2 block** radius
