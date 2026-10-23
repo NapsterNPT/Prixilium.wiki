@@ -1,5 +1,3 @@
-# Prixilium
-
 [![Download on Modrinth](https://img.shields.io/modrinth/dt/prixilium?style=for-the-badge&color=gold)](https://modrinth.com/mod/prixilium)
 [![Latest Release](https://img.shields.io/github/v/release/NapsterNPT/prixilium?style=for-the-badge&color=gold)](https://github.com/NapsterNPT/prixilium/releases)
 [![GitHub](https://img.shields.io/badge/GitHub-Source_Code-gold?style=for-the-badge)](https://github.com/NapsterNPT/prixilium)
