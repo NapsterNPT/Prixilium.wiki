@@ -1,5 +1,3 @@
-# Getting Started
-
 New to Prixilium? This page will cover installation, requirements, and your first steps into a world corrupted by the virus. 
 
 ---
