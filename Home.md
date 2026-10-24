@@ -8,7 +8,7 @@
 | **Loader** | Fabric (Loader 0.19.3+) and Fabric API |
 | **Java** | 21+ |
 | **License** | LGPL-3.0 |
-| **Author** | NapsterNPT |
+| **Author** | [NapsterNPT](https://napsternpt.github.io/) |
 
 ## Where to start
 
@@ -36,5 +36,6 @@ Any other source is **unofficial**.
 ## Links
 
 - [Source code](https://github.com/NapsterNPT/Prixilium)
-- [Issue tracker](https://github.com/NapsterNPT/Prixilium/issues)
-- [Author's site](https://napsternpt.github.io/)
+- [Issue tracker](https://github.com/NapsterNPT/prixilium/issues)
+- [Project](https://github.com/users/NapsterNPT/projects/2)
+- [Excalidraw](https://excalidraw.com/#json=nPAAv3ZfVSt_7R5w9LXBW,Sci-Mce4mcDlISmTbjoTzg)
