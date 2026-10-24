@@ -35,16 +35,16 @@ Models, recipes, loot tables, tags, advancements and worldgen data are generated
 
 Main package: `net.napsternpt.prixilium`
 
-| Package | Contents |
-|---|---|
-| `block` | Blocks, block entities and renderers |
-| `item` | Items, charms and armor materials |
-| `entity` | Mobs, AI goals, models, renderers and projectiles |
-| `effect`, `potion` | Status effects and potions |
-| `world` | Chunk generator, structures, features |
-| `datagen` | Data generators (models, recipes, tags, loot, advancements, biome) |
-| `mixin` | Mixins (time stop, illness, sleep, and more) |
-| `network`, `screen`, `client` | Packets and client-side screens |
-| `util` | Tags, game rules, item groups, data components |
+| Package                       | Contents                                                           |
+|-------------------------------|--------------------------------------------------------------------|
+| `block`                       | Blocks, block entities and renderers                               |
+| `item`                        | Items, charms and armor materials                                  |
+| `entity`                      | Mobs, AI goals, models, renderers and projectiles                  |
+| `effect`, `potion`            | Status effects and potions                                         |
+| `world`                       | Chunk generator, structures, features                              |
+| `datagen`                     | Data generators (models, recipes, tags, loot, advancements, biome) |
+| `mixin`                       | Mixins (time stop, illness, sleep, and more)                       |
+| `network`, `screen`, `client` | Packets and client-side screens                                    |
+| `util`                        | Tags, game rules, item groups, data components                     |
 
 Entrypoints (from `fabric.mod.json`): `Prixilium` (main), `PrixiliumClient` (client), `PrixiliumDataGenerator` (datagen).

@@ -26,17 +26,17 @@ The **Thermometer** tells you if a player is ill. Hold right-click to measure: t
 
 **Prixilium Immunity** makes you ignore Prixilium Slowness.
 
-| Source | Details |
-|---|---|
-| **Prixilium Oil** | Edible item, gives Immunity when eaten (a bit like a spider eye) |
-| **Potion of Prixilium Immunity** | Brewed from an Awkward Potion and **Prixilium Oil** |
-| **Closed Prixilium Perl** | As a stew ingredient, gives Immunity for 7 seconds |
+| Source                           | Details                                                          |
+|----------------------------------|------------------------------------------------------------------|
+| **Prixilium Oil**                | Edible item, gives Immunity when eaten (a bit like a spider eye) |
+| **Potion of Prixilium Immunity** | Brewed from an Awkward Potion and **Prixilium Oil**              |
+| **Closed Prixilium Perl**        | As a stew ingredient, gives Immunity for 7 seconds               |
 
 ## Potions
 
-| Potion | Brewing |
-|---|---|
-| Prixilium Slowness (also splash, lingering, tipped arrow) | Awkward Potion + **Prixilium** |
+| Potion                                                    | Brewing                            |
+|-----------------------------------------------------------|------------------------------------|
+| Prixilium Slowness (also splash, lingering, tipped arrow) | Awkward Potion + **Prixilium**     |
 | Prixilium Immunity (also splash, lingering, tipped arrow) | Awkward Potion + **Prixilium Oil** |
 
 ## Other effects

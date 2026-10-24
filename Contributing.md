@@ -4,7 +4,7 @@
 
 Open an issue on the [issue tracker](https://github.com/NapsterNPT/Prixilium/issues)
 
-Wouble be hopefull to also say: 
+Would be helpfully to also tell the: 
 
 - Minecraft, Fabric Loader, Fabric API and Prixilium versions
 - Other installed mods
@@ -14,7 +14,3 @@ Wouble be hopefull to also say:
 ## Suggesting features
 
 Open an issue describing the idea and why it fits the mod.
-
-## License
-
-Prixilium is released under **LGPL-3.0**. See the [LICENSE](https://github.com/NapsterNPT/Prixilium/blob/master/LICENSE) file.

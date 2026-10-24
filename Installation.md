@@ -2,12 +2,12 @@
 
 ## Requirements
 
-| Requirement | Version |
-|---|---|
-| Minecraft | 1.21.11 |
-| [Fabric Loader](https://fabricmc.net/use/installer/) | 0.19.3 or newer |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | Required (any version for 1.21.11) |
-| Java | 21 or newer |
+| Requirement                                          | Version                            |
+|------------------------------------------------------|------------------------------------|
+| Minecraft                                            | 1.21.11                            |
+| [Fabric Loader](https://fabricmc.net/use/installer/) | 0.19.3 or newer                    |
+| [Fabric API](https://modrinth.com/mod/fabric-api)    | Required (any version for 1.21.11) |
+| Java                                                 | 21 or newer                        |
 
 The mod works on both client and server (`environment: *`), so install it on both sides for multiplayer.
 

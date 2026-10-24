@@ -15,14 +15,14 @@ So you have a limited time to use the Virus before it dies.
 
 **Prixigrass** and other infected blocks beside stone spread the virus using random ticks. Each time, it makes 128 attempts at random blocks within 2 blocks of itself (a 5×5×5 area).
 
-| Original block | Becomes |
-|---|---|
-| Grass block, Podzol, Mycelium | **Prixigrass** |
-| Dirt, Coarse Dirt, Rooted Dirt | **Prixisoil** |
-| Short grass, ferns, bushes, dead bush, flowers, tall plants, pitcher plant, etc. | **Prixilium** |
-| Overworld and Nether logs | **Prixilium Log** |
-| Wood blocks | **Prixilium Wood** |
-| Leaves, Nether Wart Block, Warped Wart Block | **Prixilium Leaves** |
+| Original block                                                                   | Becomes              |
+|----------------------------------------------------------------------------------|----------------------|
+| Grass block, Podzol, Mycelium                                                    | **Prixigrass**       |
+| Dirt, Coarse Dirt, Rooted Dirt                                                   | **Prixisoil**        |
+| Short grass, ferns, bushes, dead bush, flowers, tall plants, pitcher plant, etc. | **Prixilium**        |
+| Overworld and Nether logs                                                        | **Prixilium Log**    |
+| Wood blocks                                                                      | **Prixilium Wood**   |
+| Leaves, Nether Wart Block, Warped Wart Block                                     | **Prixilium Leaves** |
 
 ## Virus Reactor
 
@@ -39,11 +39,11 @@ The reactor only converts ground blocks (grass-type to Prixigrass, dirt-type to 
 
 Small ruined **reactor structures** (built of deepslate bricks and stone bricks) generate in the Overworld. They come in three versions:
 
-| Version | Contains |
-|---|---|
-| Full reactor | A ready-to-use **Virus Reactor**
-| Core only | A **Reactor Core**
-| Stand only | A **Stand**
+| Version      | Contains                         |
+|--------------|----------------------------------|
+| Full reactor | A ready-to-use **Virus Reactor** |
+| Core only    | A **Reactor Core**               |
+| Stand only   | A **Stand**                      |
 
 They generate in forests, taigas, jungles, savannas, badlands, plains (including sunflower plains), meadows, cherry groves, groves, snowy plains and deserts, roughly one per 34×34 chunk region (never closer than 8 chunks to another). A Reactor Core plus a Stand can also be crafted into a Virus Reactor (see [Blocks](Blocks)).
 
@@ -51,7 +51,7 @@ They generate in forests, taigas, jungles, savannas, badlands, plains (including
 
 - **Shears:** right-click Prixigrass with shears to turn it back into a grass block. It drops a Prixilium item and damages the shears.
 - **Game rule:** `/gamerule prixilium:prixilium_expands false` stops the natural spread. See [Game Rules and Resource Packs](Game-Rules-and-Resource-Packs).
-- **Water:** the virus does not spread onto blocks that are in or under water.
+- **Water:** the virus does not spread onto blocks that are in or underwater.
 - **Burning:** Prixilium wood can be burned with flint and steel, giving the *Burned Prixilium* wood set (see [Blocks](Blocks)).
 
 ## Immune creatures
