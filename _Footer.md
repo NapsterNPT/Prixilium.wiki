@@ -1,0 +1,1 @@
+Prixilium is licensed under LGPL-3.0, see the [LICENSE](https://github.com/NapsterNPT/Prixilium/blob/master/LICENSE) file. · [Modrinth](https://modrinth.com/mod/prixilium) · [Report an issue](https://github.com/NapsterNPT/Prixilium/issues)
