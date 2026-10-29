@@ -4,7 +4,7 @@ The **Prixiverse** is a custom dimension. It contains the **Prixilium biome**.
 
 ## Getting in
 
-Go to bed bed while you are **ill**. You are teleported to the Prixiverse.
+Go to bed while you are **ill**. You are teleported to the Prixiverse.
 
 See [Illness and Immunity](Illness-and-Immunity) for how to get ill.
 
@@ -73,5 +73,5 @@ Prixilium Perls are flowers that react to the biome. They are **open** inside th
 
 | State  | Stew effect                    |
 |--------|--------------------------------|
-| Open   | Prixilium Slowness, 11 seconds |
-| Closed | Prixilium Immunity, 7 seconds  |
+| Open   | Prixilium Immunity, 11 seconds |
+| Closed | Prixilium Slowness, 7 seconds  |

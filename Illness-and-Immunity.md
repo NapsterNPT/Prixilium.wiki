@@ -30,7 +30,7 @@ The **Thermometer** tells you if a player is ill. Hold right-click to measure: t
 |----------------------------------|------------------------------------------------------------------|
 | **Prixilium Oil**                | Edible item, gives Immunity when eaten (a bit like a spider eye) |
 | **Potion of Prixilium Immunity** | Brewed from an Awkward Potion and **Prixilium Oil**              |
-| **Closed Prixilium Perl**        | As a stew ingredient, gives Immunity for 7 seconds               |
+| **Open Prixilium Perl**          | As a stew ingredient, gives Immunity for 11 seconds              |
 
 ## Potions
 

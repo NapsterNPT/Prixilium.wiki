@@ -10,8 +10,8 @@ Every block added by Prixilium.
 | **Prixigrass**            | Infected grass. Spreads the virus and can be sheared back into grass. See [The Virus](The-Virus)                 | **Crafting:** Grass Block + Prixilium                                           |
 | **Prixisoil**             | Infected dirt                                                                                                    | **Crafting:** Dirt + Prixilium                                                  |
 | **Prixtone**              | Infected stone                                                                                                   | **Crafting:** Stone + Prixilium                                                 |
-| **Open Prixilium Perl**   | Flower that is open in the Prixilium biome. Stew effect: Prixilium Slowness                                      | **Found:** in the Prixilium biome                                               |
-| **Closed Prixilium Perl** | Flower that is closed outside the biome. Stew effect: Prixilium Immunity                                         | **Found:** outside the Prixilium biome                                          |
+| **Open Prixilium Perl**   | Flower that is open in the Prixilium biome. Stew effect: Prixilium Immunity                                      | **Found:** in the Prixilium biome                                               |
+| **Closed Prixilium Perl** | Flower that is closed outside the biome. Stew effect: Prixilium Slowness                                         | **Found:** outside the Prixilium biome                                          |
 | **Prixilium Petals**      | Petals patch                                                                                                     | **Found:** in the Prixilium biome                                               |
 
 ## Prixilium wood set
@@ -86,4 +86,26 @@ Two sets: light **Prixilium Bricks** and **Dark Prixilium Bricks**. The dark bri
 | **Obelisk of Charms**       | Processes charms with fuel. See [Charms](Charms)                                                                      | No crafting recipe. Only available with commands or in Creative                                                                                                                                                                            |
 | **Prixiverse Portal Block** | The exit of the Prixiverse. Shows the credits. See [The Prixiverse](The-Prixiverse)                                   | **Found:** in the portal structure of the Prixiverse                                                                                                                                                                                       |
 
-<!-- TODO: block hardness and tool requirements -->
+## Hardness and tools
+
+Hardness is how long a block takes to break; higher is slower. **Required tier** is the lowest tool tier that still lets the block drop. Blocks marked **None** can be broken by hand and still drop.
+
+| Block                                                                                                          | Hardness    | Best tool                          | Required tier |
+|----------------------------------------------------------------------------------------------------------------|-------------|------------------------------------|---------------|
+| **Prixilium**, **Open/Closed Prixilium Perl**, **Prixilium Petals**                                            | Instant     | Any                                | None          |
+| **Prixilium Resin**                                                                                            | 0.2         | Any                                | None          |
+| **Prixigrass**                                                                                                 | 0.6         | Shovel                             | None          |
+| **Prixisoil**                                                                                                  | 0.5         | Shovel                             | None          |
+| **Prixilium Leaves**                                                                                           | 0.2         | Shears (Hoe and Sword also faster) | None          |
+| **Prixilium** and **Burned Prixilium** wood set (log, wood, planks, stairs, slab, fence, gate, door, trapdoor) | 2.0         | Axe                                | None          |
+| **Prixtone**                                                                                                   | 1.5         | Pickaxe                            | Stone         |
+| **Prixilium Bricks**, Cracked, Chiseled, Brick Stairs/Slab/Wall, and all **Dark Prixilium** brick variants     | 1.5         | Pickaxe                            | Stone         |
+| **Prixilium Grate** and **Dark Prixilium Grate**                                                               | 3.0         | Pickaxe                            | Stone         |
+| **Prixilium Exhaust**                                                                                          | 1.5         | Pickaxe                            | Stone         |
+| **Rift** and **Rift Core**                                                                                     | 0.1         | Any                                | None          |
+| **Prixilium Lamp**                                                                                             | 0.5         | Any                                | None          |
+| **Stand**                                                                                                      | 3.5         | Pickaxe                            | None          |
+| **Reactor Core**                                                                                               | 4.0         | Pickaxe                            | None          |
+| **Virus Reactor**                                                                                              | 5.0         | Pickaxe                            | None          |
+| **Obelisk of Charms**                                                                                          | 5.0         | Pickaxe                            | None          |
+| **Prixiverse Portal Block**                                                                                    | Unbreakable | —                                  | —             |
