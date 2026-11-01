@@ -1,6 +1,8 @@
 # Welcome to the Prixilium Wiki
 
-**Prixilium** is a virus-themed Fabric mod for Minecraft. A virus called *Prixilium* spreads across the world and infects blocks. Carry it too long and you get sick, and when you sleep while ill, you wake up in the **Prixiverse**, a strange dimension of its own. The mod adds new blocks, items, mobs, charms, a boss and a new biome, all built around the virus.
+**Prixilium** is a virus-themed Fabric mod for Minecraft. A virus called *Prixilium* spreads across the world and infects blocks. Carry it too long and you get sick, and when you sleep while ill, you wake up in **Prixiverse**, a strange dimension of its own. The mod adds new blocks, items, mobs, charms, a boss and a new biome, all built around the virus.
+
+Your journey starts with a mysterious **Letter**, given to you the first time you join.
 
 |               |                                             |
 |---------------|---------------------------------------------|
@@ -14,10 +16,11 @@
 
 | I want to…                                   | Go to                                                                       |
 |----------------------------------------------|-----------------------------------------------------------------------------|
+| Read the Letter you receive on first join    | [Items → The Letter](Items#the-letter)                                      |
 | Install the mod                              | [Installation](Installation)                                                |
 | Learn how the virus spreads                  | [The Virus](The-Virus)                                                      |
 | Understand Illness, slowness and immunity    | [Illness and Immunity](Illness-and-Immunity)                                |
-| Explore the other dimension and its biome    | [The Prixiverse](The-Prixiverse)                                            |
+| Explore the other dimension and its biome    | [Prixiverse](Prixiverse)                                                    |
 | Meet the creatures and the boss              | [Mobs](Mobs)                                                                |
 | Use charms and the Obelisk                   | [Charms](Charms)                                                            |
 | Browse every block and item                  | [Blocks](Blocks) · [Items](Items)                                           |

@@ -16,7 +16,7 @@ You are not slowed if you have **Prixilium Immunity**, or if a creature is immun
 - You catch it when your **Virus (Alive)** reaches 0 HP and turns into a **Virus (Dead)** (only if the `allow_illness` game rule is on).
 - It lasts a random time, from 1,000 to 24,000 ticks (about 50 seconds to 20 minutes).
 - Use the Thermometer to check.
-- If you **sleep while ill**, you are sent to the [The Prixiverse](The-Prixiverse).
+- If you **sleep while ill**, you are sent to the [Prixiverse](Prixiverse).
 
 ### Thermometer
 

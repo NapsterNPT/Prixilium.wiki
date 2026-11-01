@@ -52,7 +52,7 @@ A large boss, 2 blocks wide and tall.
 | Knockback resistance | Full                                    |
 | Drops                | 2× Rift's Paw, 1× Rift's Shell          |
 
-- **Spawn:** it appears when you **break the Rift block** in the **Rift Temple** in the Prixiverse (see [The Prixiverse](The-Prixiverse)).
+- **Spawn:** it appears when you **break the Rift block** in the **Rift Temple** in the Prixiverse (see [Prixiverse](Prixiverse)).
 - **Attacks:** a **slam shockwave**, a **spin attack**, and it chases the player.
 - **Projectiles are reflected** back at whoever fired them, and deal no damage to the Rift.
 - **When it dies,** it enters the **second stage**.

@@ -16,7 +16,7 @@
 **The virus**
 - [The Virus](The-Virus)
 - [Illness and Immunity](Illness-and-Immunity)
-- [The Prixiverse](The-Prixiverse)
+- [Prixiverse](Prixiverse)
 
 **Settings**
 - [Game Rules and Resource Packs](Game-Rules-and-Resource-Packs)

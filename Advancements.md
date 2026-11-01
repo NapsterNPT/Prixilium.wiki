@@ -1,11 +1,12 @@
 # Advancements
 
-Prixilium adds its own advancement tab, with the root advancement **Prixilium**: *"Let the infestation begin"*. Complete all of them for **Completionist**.
+Prixilium adds its own advancement tab. Its root advancement is **A suspicious letter**, unlocked when you receive your Letter on your first join. Complete all of them for **Completionist**.
 
 ## Story
 
 | Advancement          | How to get it                     |
 |----------------------|-----------------------------------|
+| A suspicious letter  | Receive the Letter                |
 | It's Dead...         | Let the virus die                 |
 | Is This a Nightmare? | Sleep while ill                   |
 | This is the End      | Find the exit                     |
